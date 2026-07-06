@@ -16,11 +16,7 @@ let package = Package(
     targets: [
         .target(
             name: "TPCircularBuffer",
-            path: ".",
-            exclude: [
-                "TPCircularBuffer.podspec",
-                "README.markdown"
-            ],
+            path: "Sources",
             publicHeadersPath: ".",
             linkerSettings: [
                 .linkedFramework("AudioToolbox")
